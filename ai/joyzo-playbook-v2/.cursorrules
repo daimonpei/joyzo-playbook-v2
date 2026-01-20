@@ -1,0 +1,51 @@
+# Cursor Rules for AI Playbook
+
+このプロジェクトで作業する際は、以下のルールに従ってください。
+
+## プレイブックの読み込み方法
+
+**重要**: このプロジェクトには約2,369行のドキュメントがありますが、すべてを読み込む必要はありません。
+
+### ステップ1: クイックリファレンスを読み込む（必須）
+
+まず、以下のファイルを読み込んでください：
+
+```
+docs/ai/QUICK_REFERENCE.md
+```
+
+このファイルには、必要最小限の情報（約500トークン）がまとめられています。
+
+### ステップ2: プロジェクトタイプに応じて追加のドキュメントを読み込む
+
+プロジェクトタイプに応じて、以下のファイルを追加で読み込んでください：
+
+- **kintoneプラグイン開発**: `docs/ai/domains/kintone-plugin/40_playbook.md`
+- **kintoneカスタマイズ開発**: `docs/ai/domains/kintone-customize/40_playbook.md`
+- **AI機能を実装**: `docs/ai/25_ai_development.md`
+
+### ステップ3: 問題が発生した場合のみ
+
+問題が発生した場合のみ、以下のファイルを読み込んでください：
+
+- `docs/ai/60_troubleshooting.md`
+
+## 読み込まないでください
+
+以下のファイルは、通常の実装では読み込む必要がありません：
+
+- `docs/ai/EVALUATION_REPORT.md`
+- `docs/ai/IMPROVEMENT_SUMMARY.md`
+- `docs/ai/AI_READABILITY_EVALUATION.md`
+- `docs/ai/USAGE_GUIDE.md`
+
+## まとめ
+
+**最小セット（推奨）**:
+1. `docs/ai/QUICK_REFERENCE.md`（必須、約500トークン）
+
+**標準セット（実装時）**:
+1. `docs/ai/QUICK_REFERENCE.md`（必須）
+2. 対象ドメインの`40_playbook.md`（必要に応じて）
+
+詳細は `AI_START_HERE.md` を参照してください。
